@@ -121,7 +121,7 @@ class Footprint(HasPosition, HasOrientation, Selectable, BoardItem):
 
     def flip(self) -> None:
         if SWIG_version >= 7:
-            self._obj.Flip(self._obj.GetCenter(), False)
+            self._obj.Flip(self._obj.GetCenter(), True)
         else:
             self._obj.Flip(self._obj.GetCenter())
 
